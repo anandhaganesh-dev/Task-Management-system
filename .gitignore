@@ -1,0 +1,28 @@
+# 🔹 Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🔹 Virtual Environment
+.venv/
+
+# 🔹 Environment variables
+.env
+
+# 🔹 IDE
+.vscode/
+.idea/
+
+# 🔹 OS files
+.DS_Store
+Thumbs.db
+
+# 🔹 Logs
+*.log
+
+node_modules/
+
+dist/
+
+build/
